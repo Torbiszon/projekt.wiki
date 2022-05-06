@@ -1,4 +1,5 @@
 Temat Projektu: Wypożyczalnia filmów
+Projekt będę wykonywał wraz z Konradem Czuchrą 
  
 Wizualne:
  
