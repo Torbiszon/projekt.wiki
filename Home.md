@@ -1,7 +1,5 @@
 Temat Projektu: Wypożyczalnia filmów
 
-Projekt będę wykonywał wraz z Konradem Czuchrą 
- 
 Wizualne:
  
 1.Okno logowania
@@ -42,3 +40,6 @@ Techniczne:
 2.Operacje na bazie danych
 - Dodawanie nowych rekordów
 - Usuwanie rekordów  
+
+Projekt będę wykonywał wraz z Konradem Czuchrą 
+ 
